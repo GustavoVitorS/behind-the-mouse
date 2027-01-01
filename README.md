@@ -22,7 +22,7 @@ V2 starts with the original 45 lines. Use the **Linhas** slider for a quick chan
 | Pause button or Space | Pause or resume the animation |
 | Chevron or H | Collapse or expand the controls |
 
-Keyboard shortcuts work outside the input fields. When a button has focus, Space activates that button. The animation starts paused if the device requests reduced motion.
+Keyboard shortcuts work outside the input fields. When a button has focus, Space activates that button. The animation starts automatically.
 
 ## 📱 Multi-touch
 

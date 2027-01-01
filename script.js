@@ -6,7 +6,6 @@ const glow = document.createElement("canvas"),
   light = glow.getContext("2d");
 const range = $("#range"),
   count = $("#count");
-const reduced = matchMedia("(prefers-reduced-motion: reduce)");
 const palettes = [
   ["#29efff", "#1995ff", "#6160ff", "#bf47ff", "#ff41ad"],
   ["#ff315a", "#ff7032", "#ffac42", "#ffe284", "#ff486d"],
@@ -32,7 +31,7 @@ let width,
   previous = 0,
   frame,
   palette = 0;
-let paused = reduced.matches,
+let paused = false,
   hover = false,
   held = false,
   expansion = 1;
@@ -290,10 +289,6 @@ window.onkeydown = (e) => {
   }
   if (e.code === "KeyH") $("#toggle").click();
   if (e.code === "KeyC") $("#palette").click();
-};
-reduced.onchange = () => {
-  paused = reduced.matches;
-  sync();
 };
 resize();
 recolor();
